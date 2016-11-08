@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 from nbresuse.handlers import setup_handlers
 # Jupyter Extension points
 def _jupyter_server_extension_paths():
