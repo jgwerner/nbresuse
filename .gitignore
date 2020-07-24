@@ -28,6 +28,7 @@ var/
 # IDE and code editors
 *.iml
 .idea
-.vscode
 *.code-workspace
 .history
+config.bat
+node_modules
